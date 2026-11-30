@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0284c7">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Klockäventyret</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header>
+    <div class="emoji">⏰</div>
+    <h1>Klockäventyret</h1>
+    <p>Lär dig klockan med Lillis, Storis och Digi.</p>
+  </header>
+
+  <section id="story" class="card">
+    <h2>📖 Sagan</h2>
+    <p><b>Lillis</b> är den korta visaren. Han visar timmen.</p>
+    <p><b>Storis</b> är den långa visaren. Han visar minuterna. Varje siffra betyder fem minuter.</p>
+    <p><b>Digi</b> är roboten som skriver samma tid med siffror, till exempel <b>08:30</b>.</p>
+    <button id="startBtn">Starta quizet</button>
+  </section>
+
+  <section id="quiz" class="hidden" aria-live="polite">
+    <div class="topline"><span id="progress"></span><span>⭐ <b id="score">0</b></span></div>
+    <div class="progress"><div id="bar"></div></div>
+    <p id="level" class="badge"></p>
+
+    <div id="clock" class="clock" aria-label="Analog klocka">
+      <div id="hour" class="hand hour"></div>
+      <div id="minute" class="hand minute"></div>
+      <div class="dot"></div>
+    </div>
+
+    <h2>Vad är klockan?</h2>
+    <button id="hintBtn" class="hint-button">💡 Visa ledtråd</button>
+    <p id="hint" class="hint hidden"></p>
+    <div id="answers" class="answers"></div>
+    <p id="feedback" class="feedback">Titta på en visare i taget.</p>
+    <button id="nextBtn" class="hidden">Nästa fråga →</button>
+  </section>
+
+  <section id="finish" class="card hidden">
+    <div class="emoji">🏆</div>
+    <h2>Quizet är klart!</h2>
+    <p id="result"></p>
+    <button id="againBtn">Spela igen</button>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

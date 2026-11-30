@@ -1,0 +1,16 @@
+{
+  "name": "Klockäventyret",
+  "short_name": "Klockan",
+  "description": "Lär dig analog och digital tid med Lillis, Storis och Digi.",
+  "lang": "sv",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e0f2fe",
+  "theme_color": "#0284c7",
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}

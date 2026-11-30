@@ -1,4 +1,4 @@
-const CACHE = "klockaventyret-v3";
+const CACHE = "klockaventyret-v4";
 
 const FILES = [
   "./",
